@@ -1,0 +1,77 @@
+March 2026
+Arthur-Bipedal
+
+14.03.2026
+    1045: Starting a new push for a bipedal walking robot that is fully 3D printed.
+    1138: Integrated state of the art in past, now checking the GUI - Avalonia.
+    1146: Stopped beyond a first-implementation of Windoze forms to LinuxGUI.
+    2101: Not such a big fan of the intrusive Avalonia. How 'bout plain old GTK#?
+    2112: Done and now dealing with the ever-pesky lib path.
+    2120: Fixed. Now to have it throw and error if USB is not connected.
+    2128: Pretty-print console output.
+    2136: A solid baseline to hit the ground running next session.
+15.03.2026
+    1104: Want to grab an image of the existing windoze screens for reference.
+    1105: First target today is the Animation Training as this seems to touch on all the points: Remember, Action, Movement, db.
+    1308: First pass at an implementation of the robot monitoring feature.
+    1458: Sorting ttyUSB so that some intelligence on port probing is clear. Might be helpful for other issues.
+    1505: Connectivity and reporting stable.
+    1602: Doing singular limbic tests as a way to get started. Maybe the USB camera next.
+    1621: Examining camera and not getting anywhere. Might need to address later.
+    1640: Did safety checks and range diagnostics where the habit is return to original position.
+    1653: Probed the Arduino for the MPU6050. Only one I think.
+16.03.2026
+    744: Resuming progression. Trying a new policy of the "next session prompt".
+    912: Complete. Now ready for incremental testing toward animation training, or perhaps pose hardening.
+    915: Starting with a "handshake" test.
+    925: Good but can find trouble fast. Working on an "internal visualization" of "its" body.
+    943: A "startup calibration" algorithm is available to train the robot on its body geometry. Is a fully mental "agent" required?
+    945: "The current architecture is sufficient and appropriate for now. An agent is optional, and if added, should sit above guardrails, not replace them."
+    1004: Looking for the old seating pose for start-position stability. In the meantime checking AeonVoice package and what is needed.
+    1112: Was able to do a full-lifecycle test for AeonVoice and got a handle on using a shared dev machine and behavior for repo-only instances.
+    1217: Decided to tackle the license type agreement in the package area that i didn't do last time.
+    1229: Need to find the "seated-position routine" for a stable place to begin when the robot sits askew.
+    1248: Created a new db routine and data-capture algorithm.
+    1309: Doing enforcement of routines.
+    1315: Animation training proper is next - The handshake.
+    1331: Removing the old windoze forms as will create everything anew.
+    1334: Next start AT-001.
+    1435: Just fixed the pocketsphinx package to include everything. Will add this first.
+    1442: Speaking into the mic and having it repeat by Leena using my two packages is a success.
+    1549: AT-001, Session is ready to commence.
+    1657: Audible tones for 'start' and 'stop' animation training.
+    1816: Now into training proper and working through the issues.
+    1823: A lot of old shit hanging around.
+    2015: Updated the prompt and formally ending today's session.
+20.04.2026
+    822: Purity is the focus of this work including the mounting of the new head: Transmission begin.
+    1146: Sanity in; testing and dev now.
+    1200: Stable point has been found in animation replay.
+    1700: Personality addition to workspace inevitable.
+    1853: Added linux-x64 to pocketsphinx nuget and have them in here.
+    1858: Self check function added.
+    1903: Looking very complete and retticent now.
+21.04.2026
+    949: Continuing. this time will enforce the AT-class plan group.
+03.07.2026
+    1341: Returning from ERS-7, this is looking good.
+06.07.2026
+    2019: A baseline voice for Arthur has been prepared.
+07.07.2026
+    1033: Implementing what I saw in the analysis for ERS-7 Open-R.
+    1120: Chores are nearly done. Testing to begin shortly.
+    1238: Confirm the process is working.
+    1338: Limiting the range of robotic movements to align with human-limits.
+    1342: Resume with this dotnet run --project joi-gtk -- --safe-seated-recover
+08.07.2026
+    1326: The idea of using the simulator to coordinate and orchestrate joints is a success.
+    1334: ready for the next step in sim-to-motions.
+    1548: Documented the local CoppeliaSim scene flow around scene/arthur.ttt.
+    1552: XML export confirms the imported scene already includes l_arm_z and r_arm_z.
+14.09.2026
+    1218: A new endeavour has appeared; using the joi to help play Atari video games. Currently, the camera relay only.
+    1657: Made the Real Atari 2600 window own its calibrated camera session: it now previews the rectified display, keeps a four-frame policy history, and logs processed frames with requested and Nano-confirmed relay actions. Camera Feed remains general-purpose tooling.
+    1700: Rechecked the atari-2600 watcher integration: its Python watcher is a standalone reference/commissioning tool, not a second production process. Arthur remains the .NET owner of live capture and relay lifecycle; align its policy frames next with the reference's 160x210 grayscale representation and source-capture monotonic timestamps.
+    1724: Defined three Atari experiments: Stella with a local vision model and no Nano first; Nano relay plus decision LEDs second; OpenAI vision-model evaluation third. Start with Ollama qwen3-vl:4b, stored outside the repository in Ollama's managed model directory or a dedicated OLLAMA_MODELS data volume.
+    1728: Wrote the Offline Stella Agent setup guide: local Ollama storage and qwen3-vl:4b installation, X11 Stella capture, relay-disabled trial command, logs, troubleshooting, and explicit progression to the Nano/LED and OpenAI experiments.
+        

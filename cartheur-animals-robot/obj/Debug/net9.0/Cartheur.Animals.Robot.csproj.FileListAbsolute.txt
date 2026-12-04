@@ -1,0 +1,13 @@
+/home/cartheur/ame/aiventure/aiventure-github/cartheur-joi/arthur-bipedal/cartheur-animals-robot/bin/Debug/net9.0/Cartheur.Animals.Robot.deps.json
+/home/cartheur/ame/aiventure/aiventure-github/cartheur-joi/arthur-bipedal/cartheur-animals-robot/bin/Debug/net9.0/Cartheur.Animals.Robot.dll
+/home/cartheur/ame/aiventure/aiventure-github/cartheur-joi/arthur-bipedal/cartheur-animals-robot/bin/Debug/net9.0/Cartheur.Animals.Robot.pdb
+/home/cartheur/ame/aiventure/aiventure-github/cartheur-joi/arthur-bipedal/cartheur-animals-robot/obj/Debug/net9.0/Cartheur.Animals.Robot.csproj.AssemblyReference.cache
+/home/cartheur/ame/aiventure/aiventure-github/cartheur-joi/arthur-bipedal/cartheur-animals-robot/obj/Debug/net9.0/Cartheur.Animals.Robot.GeneratedMSBuildEditorConfig.editorconfig
+/home/cartheur/ame/aiventure/aiventure-github/cartheur-joi/arthur-bipedal/cartheur-animals-robot/obj/Debug/net9.0/Cartheur.Animals.Robot.AssemblyInfoInputs.cache
+/home/cartheur/ame/aiventure/aiventure-github/cartheur-joi/arthur-bipedal/cartheur-animals-robot/obj/Debug/net9.0/Cartheur.Animals.Robot.AssemblyInfo.cs
+/home/cartheur/ame/aiventure/aiventure-github/cartheur-joi/arthur-bipedal/cartheur-animals-robot/obj/Debug/net9.0/Cartheur.Animals.Robot.csproj.CoreCompileInputs.cache
+/home/cartheur/ame/aiventure/aiventure-github/cartheur-joi/arthur-bipedal/cartheur-animals-robot/obj/Debug/net9.0/Cartheur.Animals.Robot.sourcelink.json
+/home/cartheur/ame/aiventure/aiventure-github/cartheur-joi/arthur-bipedal/cartheur-animals-robot/obj/Debug/net9.0/Cartheur.Animals.Robot.dll
+/home/cartheur/ame/aiventure/aiventure-github/cartheur-joi/arthur-bipedal/cartheur-animals-robot/obj/Debug/net9.0/refint/Cartheur.Animals.Robot.dll
+/home/cartheur/ame/aiventure/aiventure-github/cartheur-joi/arthur-bipedal/cartheur-animals-robot/obj/Debug/net9.0/Cartheur.Animals.Robot.pdb
+/home/cartheur/ame/aiventure/aiventure-github/cartheur-joi/arthur-bipedal/cartheur-animals-robot/obj/Debug/net9.0/ref/Cartheur.Animals.Robot.dll
