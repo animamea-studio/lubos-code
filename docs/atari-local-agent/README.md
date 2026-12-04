@@ -101,7 +101,7 @@ presses emulator keys or opens a relay port.
 Each run is stored under:
 
 ```text
-joi-gtk/bin/Debug/net9.0/logs/atari-stella-trial/<UTC timestamp>/
+joi-gtk/bin/Debug/net11.0/logs/atari-stella-trial/<UTC timestamp>/
 ```
 
 The directory contains captured `screen-*.jpg` frames and `trial.jsonl`. Review

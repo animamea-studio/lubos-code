@@ -84,7 +84,8 @@ namespace Cartheur.Animals.Robot
         {
             try
             {
-                IoController = new GpioController(PinNumberingScheme.Logical);
+                // System.Device.Gpio 4.x uses logical numbering by default.
+                IoController = new GpioController();
                 IoController.OpenPin(INTERRUPT_PIN);
                 IoController.Write(INTERRUPT_PIN, PinValue.Low);
                 IoController.SetPinMode(INTERRUPT_PIN, PinMode.Input);

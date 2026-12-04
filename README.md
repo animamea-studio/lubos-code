@@ -45,7 +45,7 @@ The formal policy, milestones, and acceptance criteria are in
 
 ## Prerequisites
 
-- .NET SDK 9.0
+- .NET SDK 11.0 (the repository pins SDK `11.0.100` in `global.json`)
 - Linux graphical desktop session for the GTK application (`DISPLAY` or
   `WAYLAND_DISPLAY`); CLI commands can run without a desktop session.
 - GTK runtime dependencies appropriate to the target Linux distribution.

@@ -95,7 +95,7 @@ dotnet run --project joi-gtk/joi-gtk.csproj -- --import-sim-training docs/templa
 
 This writes to:
 
-- `joi-gtk/bin/Debug/net9.0/db/trainings.db`
+- `joi-gtk/bin/Debug/net11.0/db/trainings.db`
 
 Create a joint-vector log for the live TCP bridge:
 

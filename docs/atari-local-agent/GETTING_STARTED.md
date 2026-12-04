@@ -28,7 +28,7 @@ actions; it cannot access the Nano relay or real Atari hardware.
 5. Review the screenshots and proposed text actions in:
 
    ```text
-   joi-gtk/bin/Debug/net9.0/logs/atari-stella-trial/<timestamp>/
+   joi-gtk/bin/Debug/net11.0/logs/atari-stella-trial/<timestamp>/
    ```
 
 If screenshot capture fails, run the command from the graphical desktop session,
