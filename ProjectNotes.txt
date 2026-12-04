@@ -74,4 +74,6 @@ Arthur-Bipedal
     1700: Rechecked the atari-2600 watcher integration: its Python watcher is a standalone reference/commissioning tool, not a second production process. Arthur remains the .NET owner of live capture and relay lifecycle; align its policy frames next with the reference's 160x210 grayscale representation and source-capture monotonic timestamps.
     1724: Defined three Atari experiments: Stella with a local vision model and no Nano first; Nano relay plus decision LEDs second; OpenAI vision-model evaluation third. Start with Ollama qwen3-vl:4b, stored outside the repository in Ollama's managed model directory or a dedicated OLLAMA_MODELS data volume.
     1728: Wrote the Offline Stella Agent setup guide: local Ollama storage and qwen3-vl:4b installation, X11 Stella capture, relay-disabled trial command, logs, troubleshooting, and explicit progression to the Nano/LED and OpenAI experiments.
-        
+04.12.2026
+    1834: Too many unknowns in the last entry's workspace. Rather, pivoting to CHP00 with NXP processor that will need an interface in the head for the parallel-dual headers that corresponds to the motor controls. Then will iterate accordingly.
+    
