@@ -3,6 +3,7 @@
 [Oo]bj/
 
 # Local runtime state
+artifacts/
 logs/
 db/
 *.db
