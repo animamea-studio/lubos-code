@@ -1,0 +1,16 @@
+# .NET build output and intermediate files
+[Bb]in/
+[Oo]bj/
+
+# Local runtime state
+logs/
+db/
+*.db
+*.db-shm
+*.db-wal
+
+# Local IDE and user settings
+.vs/
+.idea/
+*.user
+*.suo
